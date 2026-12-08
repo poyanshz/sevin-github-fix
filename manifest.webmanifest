@@ -1,0 +1,31 @@
+{
+  "name": "آتلیه عکس سوین — عکاسی، فیلمبرداری و آتلیه عروس",
+  "short_name": "آتلیه عکس سوین",
+  "description": "لحظه می‌گذرد، احساس می‌ماند",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f2e5d1",
+  "theme_color": "#f2e5d1",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

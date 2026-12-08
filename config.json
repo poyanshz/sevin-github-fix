@@ -1,0 +1,53 @@
+{
+  "name": "آتلیه عکس سوین",
+  "title": "عکاسی، فیلمبرداری و آتلیه عروس",
+  "tagline": "لحظه می‌گذرد، احساس می‌ماند",
+  "avatar": "assets/logo.png",
+  "logoInitial": "س",
+  "accent": "#4a1c3d",
+  "accent2": "#7a2f5f",
+  "status": {
+    "text": "پذیرش سفارش",
+    "available": true
+  },
+  "about": "در آتلیه سوین، پرتره، عکس خانوادگی و کودک را در فضایی آرام و با نور طبیعی ثبت می‌کنیم؛ آتلیه عروس و داماد و فیلمبرداری مجالس هم با تیم همراه انجام می‌شود. از انتخاب لباس و ژست تا تحویل فایل‌های نهایی همراهتان هستیم.",
+  "phone": "+989173110494",
+  "whatsapp": "+989173110494",
+  "email": "",
+  "location": "مجتمع تجاری تفریحی خلیج‌فارس، تجاری 2، بلوک 6، پلاک 2666",
+  "website": "",
+  "services": [
+    "آتلیه عروس و داماد",
+    "فیلمبرداری مجالس",
+    "عکاسی عروسی و نامزدی",
+    "عکاسی پرتره",
+    "عکاسی خانوادگی",
+    "عکاسی کودک و نوزاد",
+    "عکاسی محصول",
+    "چاپ عکس و آلبوم",
+    "عکس ⁦۴×۳⁩",
+    "مشاوره و انجام تولید محتوا"
+  ],
+  "socials": [
+    {
+      "type": "instagram",
+      "label": "اینستاگرام",
+      "url": "https://instagram.com/photo_sevin"
+    },
+    {
+      "type": "bale",
+      "label": "بله",
+      "url": "https://ble.ir/photo_sevin",
+      "icon": "assets/social/bale.png"
+    },
+    {
+      "type": "rubika",
+      "label": "روبیکا",
+      "url": "https://rubika.ir/photosevin",
+      "icon": "assets/social/rubika.png"
+    }
+  ],
+  "siteUrl": "https://friendly-gumption-769e32.netlify.app",
+  "footerNote": "برای رزرو نوبت یا مشاوره، تماس بگیرید یا در شبکه‌های اجتماعی پیام دهید.",
+  "iconBackground": "#f2e5d1"
+}

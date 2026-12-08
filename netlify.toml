@@ -1,0 +1,5 @@
+# این سایت کاملاً استاتیک است و هیچ مرحلهٔ build ندارد.
+# این فایل جلوی اجرای build command را در Netlify می‌گیرد.
+[build]
+  command = ""
+  publish = "."

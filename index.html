@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آتلیه عکس سوین</title>
+<meta name="description" content="آتلیه عکس سوین — عکاسی، فیلم‌برداری و آتلیه عروس">
+<meta name="theme-color" content="#f2e5d1">
+<meta name="color-scheme" content="light">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="آتلیه عکس سوین">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+
+<div class="wrap">
+  <main class="card" id="card">
+    <div class="card-glow" aria-hidden="true"></div>
+
+    <header class="profile">
+      <div class="avatar-wrap">
+        <img id="avatar" class="avatar" alt="" width="104" height="104" decoding="async">
+        <span class="avatar-dot" id="avatarDot" title="آماده همکاری"></span>
+      </div>
+      <h1 id="name" class="name">&nbsp;</h1>
+      <p id="title" class="role">&nbsp;</p>
+      <div id="status" class="status" hidden>
+        <span class="pulse" aria-hidden="true"></span><span id="statusText"></span>
+      </div>
+      <p id="tagline" class="tagline"></p>
+    </header>
+
+    <nav class="quick" aria-label="راه‌های ارتباطی">
+      <a id="btnCall" class="tile" href="#" aria-label="تماس تلفنی">
+        <span class="tile-ic" data-icon="phone"></span><span class="tile-tx">تماس</span>
+      </a>
+      <a id="btnWhatsapp" class="tile" href="#" target="_blank" rel="noopener" aria-label="واتساپ">
+        <span class="tile-ic" data-icon="whatsapp"></span><span class="tile-tx">واتساپ</span>
+      </a>
+      <a id="btnEmail" class="tile" href="#" aria-label="ایمیل">
+        <span class="tile-ic" data-icon="mail"></span><span class="tile-tx">ایمیل</span>
+      </a>
+    </nav>
+
+    <div class="actions">
+      <button id="btnVcard" class="btn btn-solid" type="button">
+        <span class="tile-ic" data-icon="contact"></span>ذخیره مخاطب
+      </button>
+      <button id="btnShare" class="btn btn-ghost" type="button">
+        <span class="tile-ic" data-icon="share"></span>اشتراک‌گذاری
+      </button>
+    </div>
+
+    <section class="block" id="servicesBlock">
+      <h2 class="block-title">خدمات و نوع کار</h2>
+      <ul id="services" class="chips"></ul>
+    </section>
+
+    <section class="block" id="aboutBlock">
+      <h2 class="block-title">درباره من</h2>
+      <p id="about" class="about"></p>
+      <p id="metaLine" class="meta"></p>
+    </section>
+
+    <section class="block" id="socialBlock">
+      <h2 class="block-title">شبکه‌های اجتماعی</h2>
+      <div id="socials" class="socials"></div>
+    </section>
+
+    <section class="block" id="locationBlock" hidden>
+      <h2 class="block-title">آدرس</h2>
+      <p class="address"><span class="tile-ic" data-icon="pin"></span><span id="locationText"></span></p>
+    </section>
+
+    <footer class="card-foot">
+      <button id="btnInstallInline" class="install-inline" type="button" hidden>
+        <span class="tile-ic" data-icon="download"></span>افزودن به صفحه اصلی
+      </button>
+      <p id="footerNote" class="foot-note"></p>
+    </footer>
+  </main>
+</div>
+
+<div id="installBar" class="install-bar" hidden>
+  <div class="install-txt">
+    <strong>کارت را روی گوشی نصب کن</strong>
+    <span>دسترسی سریع، بدون نیاز به اینترنت</span>
+  </div>
+  <div class="install-actions">
+    <button id="btnInstall" class="btn btn-solid btn-sm" type="button">نصب</button>
+    <button id="btnInstallClose" class="icon-btn" type="button" aria-label="بستن">✕</button>
+  </div>
+</div>
+
+<div id="iosModal" class="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="iosTitle">
+    <button class="modal-x" id="iosClose" type="button" aria-label="بستن">✕</button>
+    <h3 id="iosTitle">افزودن به صفحه اصلی آیفون</h3>
+    <ol class="steps">
+      <li>در سافاری روی دکمهٔ <b>اشتراک‌گذاری</b> (مربع با فلش رو به بالا) بزنید.</li>
+      <li>گزینهٔ <b>Add to Home Screen</b> را انتخاب کنید.</li>
+      <li>روی <b>Add</b> بزنید؛ آیکون کارت روی صفحهٔ گوشی ظاهر می‌شود.</li>
+    </ol>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
