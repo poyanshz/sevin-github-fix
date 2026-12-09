@@ -4,8 +4,8 @@
   "tagline": "لحظه می‌گذرد، احساس می‌ماند",
   "avatar": "assets/logo.png",
   "logoInitial": "س",
-  "accent": "#4a1c3d",
-  "accent2": "#7a2f5f",
+  "accent": "#3c0b2c",
+  "accent2": "#6d1f51",
   "status": {
     "text": "پذیرش سفارش",
     "available": true
@@ -47,7 +47,7 @@
       "icon": "assets/social/rubika.png"
     }
   ],
-  "siteUrl": "https://friendly-gumption-769e32.netlify.app",
+  "siteUrl": "https://poyanshz.github.io/sevin-github-fix/",
   "footerNote": "برای رزرو نوبت یا مشاوره، تماس بگیرید یا در شبکه‌های اجتماعی پیام دهید.",
   "iconBackground": "#f2e5d1"
 }
