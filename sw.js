@@ -1,5 +1,5 @@
 /* Offline support for the digital contact card. */
-const VERSION = "v6";
+const VERSION = "v7";
 const CACHE = `card-${VERSION}`;
 const CORE = [
   "./",

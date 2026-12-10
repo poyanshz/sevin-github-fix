@@ -76,7 +76,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 .pulse{position:relative;width:6px;height:6px;border-radius:50%;background:var(--green);flex:none}
 .pulse::after{content:"";position:absolute;inset:-3px;border-radius:50%;border:1px solid var(--green);animation:ping 2.4s ease-out infinite}
 @keyframes ping{0%{transform:scale(.5);opacity:.7}80%,100%{transform:scale(1.5);opacity:0}}
-.tagline{color:#6a4a60;font-size:13px;font-weight:400;line-height:1.95;margin:12px auto 0;max-width:320px}
+.tagline{color:#6a4a60;font-size:13px;font-weight:400;line-height:1.95;margin:12px auto 0;max-width:320px;text-align:justify;text-align-last:center}
 .tagline:empty{display:none}
 
 /* quick actions */
@@ -115,18 +115,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
   letter-spacing:.2px;color:var(--accent);margin:0 0 10px}
 .block-title::after{content:"";flex:1;height:1px;background:var(--stroke)}
 .chips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.chips li{display:flex;align-items:center;justify-content:center;gap:7px;text-align:center;
-  padding:9px 10px;border-radius:11px;min-height:44px;
+.chips li{display:grid;align-items:center;justify-items:stretch;
+  padding:9px 12px;border-radius:11px;min-height:44px;
   font-size:12px;font-weight:400;line-height:1.6;color:#3b1a33;background:transparent;
-  border:1px solid var(--stroke)}
-.chips li::before{content:"";width:4px;height:4px;border-radius:50%;background:var(--accent);opacity:.5;flex:none}
-.about{margin:0;color:#4a2a42;font-size:13px;line-height:2.05}
+  border:1px solid var(--stroke);text-align:justify;text-align-last:center}
+.about{margin:0;color:#4a2a42;font-size:13px;line-height:2.05;text-align:justify}
 .meta{margin:10px 0 0;color:var(--muted-2);font-size:11.5px}
 .meta:empty{display:none}
 .meta span{display:inline-flex;align-items:center;gap:5px;margin-inline-end:12px}
 
 /* address */
-.address{display:flex;align-items:flex-start;gap:8px;margin:0;color:#4a2a42;font-size:12.2px;line-height:1.95}
+.address{display:flex;align-items:flex-start;gap:8px;margin:0;color:#4a2a42;font-size:12.2px;line-height:1.95;text-align:justify}
 .address .tile-ic{width:15px;height:15px;color:var(--accent);margin-top:4px}
 
 /* socials */
@@ -143,7 +142,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-off
 
 /* footer */
 .card-foot{margin-top:24px;padding-top:14px;border-top:1px solid var(--stroke);text-align:center}
-.foot-note{color:var(--muted-2);font-size:10.5px;margin:0;line-height:1.9}
+.foot-note{color:var(--muted-2);font-size:10.5px;margin:0;line-height:1.9;text-align:justify}
 .install-inline{display:inline-flex;align-items:center;gap:6px;margin-bottom:8px;padding:0;
   border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;
   font-size:11px;font-weight:500;color:var(--accent)}
@@ -174,7 +173,7 @@ body.has-install-bar .card{padding-bottom:80px}
 .modal-box h3{margin:0 0 10px;font-size:14px;font-weight:800;color:var(--txt)}
 .modal-x{position:absolute;top:10px;left:10px;width:28px;height:28px;border:0;border-radius:8px;
   background:transparent;color:var(--muted);font-size:12px}
-.steps{margin:0;padding-inline-start:18px;color:#4a2a42;font-size:12.5px;line-height:2.1}
+.steps{margin:0;padding-inline-start:18px;color:#4a2a42;font-size:12.5px;line-height:2.1;text-align:justify}
 .steps b{color:var(--txt);font-weight:700}
 
 /* toast */
